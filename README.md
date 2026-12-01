@@ -12,7 +12,7 @@ Capstone project for Management Solutions Group — Kennesaw State University.
 
 \-Project Owner: Rachael Oduwole
 
-\- Project Manager: Benjamin Rodriguez
+\- Benjamin Rodriguez, Project Manager: 
 
 \- Team Members: Kombete Fumey, Dessalegn Shifraw
 
