@@ -10,11 +10,13 @@ Capstone project for Management Solutions Group — Kennesaw State University.
 
 \- Team Leader: Sara Dobani
 
-\-Project Owner: Rachael Oduwole
+\- Project Owner: Rachael Oduwole
 
-\- Benjamin Rodriguez, Project Manager: 
+\- Project Manager: Benjamin Rodriguez 
 
-\- Team Members: Kombete Fumey, Dessalegn Shifraw
+\- Project Admin: Kombete Fumey
+
+\- Product Owner: Dessalegn Shifraw
 
 \- Advisor: Ying Xie
 
